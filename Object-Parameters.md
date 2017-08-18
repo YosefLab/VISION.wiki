@@ -3,7 +3,7 @@
 - data_file [FILE]
 
 Input expression matrix file. This input is required and must go first.
-For formatting instructions see the [Input file formats](https://github.com/YosefLab/FastProject/wiki/Input-Files) page
+For formatting instructions see the [Input file formats](https://github.com/YosefLab/FastProjectR/wiki/Input-Files) page
 
 - housekeeping [FILE]
 
@@ -17,7 +17,7 @@ Files containing gene signatures.  Many files can be supplied here as a list. Th
 - precomputed [FILE [FILE ...]]
 
 Files containing meta-data about the cells/samples.  Labels (denoting information such as chemical stimuli) or numerical information (such as exposure time) are acceptable.
-For formatting instructions see the [Input file formats](https://github.com/YosefLab/FastProject/wiki/Input-Files) page
+For formatting instructions see the [Input file formats](https://github.com/YosefLab/FastProjectR/wiki/Input-Files) page
 
 - scone (Optional)
 
