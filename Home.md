@@ -8,6 +8,7 @@ This is the home for all FastProject documentation.
     - [Required Input Files](https://github.com/YosefLab/FastProjectR/wiki/Required-Input-Files)
         - [Gene Expression Matrix](https://github.com/YosefLab/FastProjectR/wiki/Gene-Expression-Matrix)
         - [Signatures](https://github.com/YosefLab/FastProjectR/wiki/Signatures)\*
+        - [Housekeeping Genes](https://github.com/YosefLab/FastProjectR/wiki/Housekeeping-Genes)
         - [Sample Meta-Data (a.k.a "Pre-computed Signatures")](https://github.com/YosefLab/FastProjectR/wiki/Sample-Meta-Data)\*
     - [Other Input files](https://github.com/YosefLab/FastProjectR/wiki/Other-Input-Files)
     - [Object Parameters](https://github.com/YosefLab/FastProjectR/wiki/Object-Parameters)
