@@ -13,7 +13,7 @@ saveFPOutAndViewResults(fpo)
 ```
 
 ## Using the HTML Report
-[Sample Output Report](https://github.com/YosefLab/FastProjectR/SampleOutput.png?raw=true)
+[Sample Output Report](https://raw.githubusercontent.com/YosefLab/FastProjectR/master/SampleOutput.png?token=AJVinq-i-szof-IJYXOcfAhQVulQ3-PIks5ZoK56wA%3D%3D)
 
 The HTML report currently supports a myriad of ways to interact with the results of the signatures vs projections plot. First and foremost is the table functionality to the left of the page. There are 10 tables, representing clusters of signatures based on their rank-sums across all cells. Each cell of the table is color-coded by the relative significance of the log_10 p-value associated with its consistency scores on that particular projection (which are organized by the table's columns). By clicking on the a signature name itself, the cluster will expand and display all signatures in that particular cluster. By selecting a cell in the table, the projection will display in the right hand visualization box where the points (cells) are colored by the signature's consistency scores or rank values for the given projection. 
 
