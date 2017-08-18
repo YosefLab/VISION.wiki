@@ -4,7 +4,7 @@ This is the home for all FastProject documentation.
 
 ## Covered Here
 - [Install Instructions](https://github.com/YosefLab/FastProjectR/wiki/Install-Instructions)
-- [How to run FastProject on your data](https://github.com/YosefLab/FastProjectR/wiki/Running-Fastproject---An-Example)
+- [How to run FastProject on your data](https://github.com/YosefLab/FastProjectR/wiki/Running-FastprojectR---An-Example)
     - [Required Input Files](https://github.com/YosefLab/FastProjectR/wiki/Required-Input-Files)
         - [Gene Expression Matrix](https://github.com/YosefLab/FastProjectR/wiki/Gene-Expression-Matrix)
         - [Signatures](https://github.com/YosefLab/FastProjectR/wiki/Signatures)\*
