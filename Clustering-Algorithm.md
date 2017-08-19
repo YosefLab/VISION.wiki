@@ -1,0 +1,28 @@
+## When Clustering Is Applied
+
+When the number of cells in an expression matrix is greater than 35,000, the computational and memory demands of the pipeline quickly become intractable. To enable analysis of such data, we have developed a pooling algorithm that preserves local structure while heavily diminishing the number of representative points. As a default setting, the number of cells required for a FastProject analysis after clustering is the square root of the number of cells in the input expression matrix. The purpose of this algorithm is not to heuristically find a set of informative cells, but rather to intuitively diminish the number of samples so that when analyzing the data the user can send off interesting subsets of cells for further analysis. Refer to [Using the Output Report](https://github.com/YosefLab/FastProjectR/wiki/https://github.com/YosefLab/FastProjectR/wiki/Output-Files) for more information.
+
+## Overview of the Algorithm
+To cluster the cells in the expression matrix, we rely on a graph-based clustering method called the Louvain Algorithm [Blondel et. al. (2008)](http://iopscience.iop.org/article/10.1088/1742-5468/2008/10/P10008/meta). Because forming a dense graph based on the expression matrix, we first apply three preprocessing steps to obtain a sparse K-nearest neighbors graph:
+- Identify the most informative genes by applying a Fano Filter
+- Reduce dimensionality further by applying PCA and preserving the first 30 Principal Components
+- Find the K=30 nearest neighbors for all cells using a ball-tree based model (refer to [van der Maaten (2014)](http://www.jmlr.org/papers/volume15/vandermaaten14a/vandermaaten14a.pdf)).
+
+We can then form a sparse graph from the data, involving all samples, but with only 30*N edges as opposed to N^2 in a dense distance based graph. Currently, similarities are purely the euclidean distance between each point and its 30 nearest neighbors, although an intuitively more effective measure would be applying an adaptive gaussian kernel as in [van Dijk et. al. (2017)](http://www.biorxiv.org/content/biorxiv/early/2017/02/25/111591.full.pdf). After processing the input data, we apply the Louvain Algorithm which efficiently finds a set of clusters from the input graph. 
+
+Typically, a relatively small number of clusters are found from the input graph; yet at this point each cluster contains few enough cells to apply a more traditional clustering method such as Kmeans. We find the remaining clusters (recall that by default the minimum number of clusters desired is the square root of the number of cells) by applying Kmeans iteratively to each cluster already found until a satisfactory number of clusters is found. Upon doing so, a random cell from each cluster is selected and used as a representative of the cluster during analysis. 
+
+## Benchmarking our Clustering Method
+We find that our algorithm performs very well on inputs of various sizes. 
+
+<table>
+<thead>
+<tr><th>Number of Cells</th><th>Kmeans</th><th>FastProjectR</th></tr>
+<tbody>
+<tr><td>430 cells</td><td>.005s</td><td>.118s</td></tr>
+<tr><td>1000 cells</td><td>.0356s</td><td>.147s</td></tr>
+<tr><td>5000 cells</td><td>.316s</td><td>.789s</td></tr>
+<tr><td>20000 cells</td><td>1.84s</td><td>5.38s</td></tr>
+<tr><td>50000 cells</td><td>20.07s</td><td>17.43s</td></tr>
+<tr><td>100000 cells</td><td>86.4s</td><td>52.69s</td></tr>
+<tr><td>250000 cells</td><td></td><td></td></tr>
