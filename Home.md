@@ -17,5 +17,5 @@ This is the home for all FastProject documentation.
     - [Running FastProjectR on a Sample Data Set](https://github.com/YosefLab/FastProjectR/wiki/unning-FastprojectR--An-Example)
     - [Example Input Files](https://github.com/YosefLab/FastProjectR/wiki/Example-Input-Files)
     - [FastProjectR Output Reports](https://github.com/YosefLab/FastProjectR/wiki/Example-Output-Reports)
-- [Benchmarks] (https://github.com/YosefLab/FastProjectR/wiki/Benchmarks)
+- [Benchmarks](https://github.com/YosefLab/FastProjectR/wiki/Benchmarks)
 - [FastProjectR's Clustering Algorithm](https://github.com/YosefLab/FastProjectR/wiki/Clustering-Algorithm)
