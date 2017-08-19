@@ -18,3 +18,4 @@ This is the home for all FastProject documentation.
     - [Example Input Files](https://github.com/YosefLab/FastProjectR/wiki/Example-Input-Files)
     - [FastProjectR Output Reports](https://github.com/YosefLab/FastProjectR/wiki/Example-Output-Reports)
 - [Benchmarks] (https://github.com/YosefLab/FastProjectR/wiki/Benchmarks)
+- [FastProjectR's Clustering Algorithm](https://github.com/YosefLab/FastProjectR/wiki/Clustering-Algorithm)
