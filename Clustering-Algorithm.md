@@ -20,9 +20,13 @@ We find that our algorithm performs very well on inputs of various sizes.
 <tr><th>Number of Cells</th><th>Kmeans</th><th>FastProjectR</th></tr>
 <tbody>
 <tr><td>430</td><td>.005 s</td><td>.118 s</td></tr>
-<tr><td>1000</td><td>.0356 s</td><td>.147 s</td></tr>
-<tr><td>5000</td><td>.316 s</td><td>.789 s</td></tr>
-<tr><td>20000</td><td>1.84 s</td><td>5.38 s</td></tr>
-<tr><td>50000</td><td>20.07 s</td><td>17.43 s</td></tr>
-<tr><td>100000</td><td>86.4 s</td><td>52.69 s</td></tr>
-<tr><td>250000</td><td>784.809 s</td><td>347.54 s</td></tr>
+<tr><td>1,000</td><td>.0356 s</td><td>.147 s</td></tr>
+<tr><td>5,000</td><td>.316 s</td><td>.789 s</td></tr>
+<tr><td>20,000</td><td>1.84 s</td><td>5.38 s</td></tr>
+<tr><td>50,000</td><td>20.07 s</td><td>17.43 s</td></tr>
+<tr><td>100,000</td><td>86.4 s</td><td>52.69 s</td></tr>
+<tr><td>250,000</td><td>784.809 s</td><td>347.54 s</td></tr>
+</tbody>
+</table>
+
+While Kmeans performs slightly better on smaller input sizes, for expression matrices that FastProjectR is built to analyze such a clustering method is insufficient. To this end, our algorithm scales much better and can easily handle input sizes of up to a million cells in a feasible amount of time. 
