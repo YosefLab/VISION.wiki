@@ -8,6 +8,3 @@ A step-by-step walkthrough of running FastProject on the expression data from [P
 
 For convenience, input files for the above demo.
 
-## [FastProject Output Reports](https://github.com/YosefLab/FastProjectR/wiki/Example-Output-Reports)
-
-Sample FastProject HTML output reports.
