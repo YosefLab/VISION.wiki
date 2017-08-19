@@ -19,10 +19,10 @@ We find that our algorithm performs very well on inputs of various sizes.
 <thead>
 <tr><th>Number of Cells</th><th>Kmeans</th><th>FastProjectR</th></tr>
 <tbody>
-<tr><td>430 cells</td><td>.005s</td><td>.118s</td></tr>
-<tr><td>1000 cells</td><td>.0356s</td><td>.147s</td></tr>
-<tr><td>5000 cells</td><td>.316s</td><td>.789s</td></tr>
-<tr><td>20000 cells</td><td>1.84s</td><td>5.38s</td></tr>
-<tr><td>50000 cells</td><td>20.07s</td><td>17.43s</td></tr>
-<tr><td>100000 cells</td><td>86.4s</td><td>52.69s</td></tr>
-<tr><td>250000 cells</td><td></td><td></td></tr>
+<tr><td>430 cells</td><td>.005 s</td><td>.118 s</td></tr>
+<tr><td>1000 cells</td><td>.0356 s</td><td>.147 s</td></tr>
+<tr><td>5000 cells</td><td>.316 s</td><td>.789 s</td></tr>
+<tr><td>20000 cells</td><td>1.84 s</td><td>5.38 s</td></tr>
+<tr><td>50000 cells</td><td>20.07 s</td><td>17.43 s</td></tr>
+<tr><td>100000 cells</td><td>86.4 s</td><td>52.69 s</td></tr>
+<tr><td>250000 cells</td><td>784.809 s</td><td></td></tr>
