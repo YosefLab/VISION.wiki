@@ -32,7 +32,7 @@ We find that our algorithm performs very well on inputs of various sizes.
 While Kmeans performs slightly better on smaller input sizes, for expression matrices that FastProjectR is built to analyze such a clustering method is insufficient. To this end, our algorithm scales much better and can easily handle input sizes of up to a million cells in a feasible amount of time. 
 
 ## Qualitative Performance of FastProjectR's Clustering Algorithm
-These plots compare FastProjectR's clustering algorithm's performance on small and large input sizes. As can be seen, on this two dimensional data, the algorithm cleanly separates neighborhoods within the data. 
+These plots compare FastProjectR's clustering algorithm's performance on small and large input sizes. As can be seen, on this two dimensional data, the algorithm cleanly separates neighborhoods within the data. The first plot consists of 1M cells uniformly distributed between in the interval ([0,1], [0,1]); the second is 430 cells clustered after being projected using tSNE. 
 
 ![Clustering 1 Million Cells](https://github.com/YosefLab/FastProjectR/blob/master/louvain_clustering_1m.png)
 
