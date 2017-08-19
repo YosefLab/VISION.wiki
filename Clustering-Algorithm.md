@@ -25,4 +25,4 @@ We find that our algorithm performs very well on inputs of various sizes.
 <tr><td>20000</td><td>1.84 s</td><td>5.38 s</td></tr>
 <tr><td>50000</td><td>20.07 s</td><td>17.43 s</td></tr>
 <tr><td>100000</td><td>86.4 s</td><td>52.69 s</td></tr>
-<tr><td>250000</td><td>784.809 s</td><td></td></tr>
+<tr><td>250000</td><td>784.809 s</td><td>347.54 s</td></tr>
