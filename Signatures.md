@@ -8,7 +8,7 @@ Alternately, signatures can describe changes in gene expression between two cond
 A great resource for signatuers is the MSigDB, by the Broad Institute
 - [http://software.broadinstitute.org/gsea/msigdb/](http://software.broadinstitute.org/gsea/msigdb/)
 
-By using the "Search Gene Sets" dialog, many signatures can be downloaded at once in the .gmt file format, which can be input directly into FastProject without modification.
+By using the "Search Gene Sets" dialog, many signatures can be downloaded at once in the .gmt file format, which can be input directly into VISION without modification.
 
 ### Can I create my own signatures?
 
@@ -58,7 +58,7 @@ Each line:
 
     <Signature Name> TAB <Signature Description> TAB <Gene1> TAB <Gene2> … (etc) 
  
-The signature description is ignored by FastProject: that column just exists so the format conforms to the standard .gmt format.
+The signature description is ignored by VISION: that column just exists so the format conforms to the standard .gmt format.
  
 To denote signature signs, use two lines to show the signature, with the "plus" genes in one and the "minus" genes in the other.  Add "_plus" to the signature name on the line with the "plus" genes and "_minus" to the signature name on the line with the "minus" genes.  
 
